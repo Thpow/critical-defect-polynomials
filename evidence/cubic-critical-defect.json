@@ -1,0 +1,124 @@
+{
+  "experiment": "exact cubic critical-defect double-root construction",
+  "date": "2026-12-13",
+  "construction": "If a*m^3-p^2*q=kN and gcd(ap,N)=gcd(m,p)=1, then F=q-3am*x^2+2ap*x^3 has critical point m/p, value -kN/p^2 there, discriminant 108*a^2*q*k*N, and a double root m/p modulo N.",
+  "scope": "finite toy certificates only; no asymptotic existence or search-cost theorem",
+  "certificates": [
+    {
+      "N": 11021,
+      "factorization": "103*107",
+      "a": 1,
+      "k": 2,
+      "p": 21,
+      "m": 13,
+      "q": -45,
+      "primitive_coefficients_ascending": [
+        -15,
+        0,
+        -13,
+        14
+      ],
+      "height": 15,
+      "height_exponent_logH_logN": 0.2909517461712745,
+      "root_mod_N": 9972,
+      "F_root_mod_N": 0,
+      "derivative_root_mod_N": 0,
+      "discriminant": -1322520,
+      "discriminant_over_N": -120
+    },
+    {
+      "N": 1022117,
+      "factorization": "1009*1013",
+      "a": 1,
+      "k": 7,
+      "p": 228,
+      "m": 155,
+      "q": -66,
+      "primitive_coefficients_ascending": [
+        -22,
+        0,
+        -155,
+        152
+      ],
+      "height": 155,
+      "height_exponent_logH_logN": 0.3644781554632624,
+      "root_mod_N": 829350,
+      "F_root_mod_N": 0,
+      "derivative_root_mod_N": 0,
+      "discriminant": -629624072,
+      "discriminant_over_N": -616
+    },
+    {
+      "N": 100160063,
+      "factorization": "10007*10009",
+      "a": 1,
+      "k": 1,
+      "p": 375,
+      "m": 467,
+      "q": 12,
+      "primitive_coefficients_ascending": [
+        4,
+        0,
+        -467,
+        250
+      ],
+      "height": 467,
+      "height_exponent_logH_logN": 0.33363564261339507,
+      "root_mod_N": 51014860,
+      "F_root_mod_N": 0,
+      "derivative_root_mod_N": 0,
+      "discriminant": 1602561008,
+      "discriminant_over_N": 16
+    },
+    {
+      "N": 10002200057,
+      "factorization": "100003*100019",
+      "a": 1,
+      "k": 6,
+      "p": 3053,
+      "m": 180,
+      "q": -6438,
+      "primitive_coefficients_ascending": [
+        -3219,
+        0,
+        -270,
+        3053
+      ],
+      "height": 3219,
+      "height_exponent_logH_logN": 0.3507687465378667,
+      "root_mod_N": 9478010077,
+      "F_root_mod_N": 0,
+      "derivative_root_mod_N": 0,
+      "discriminant": -2607963640662123,
+      "discriminant_over_N": -260739
+    },
+    {
+      "N": 1000036000099,
+      "factorization": "1000003*1000033",
+      "a": 1,
+      "k": 4,
+      "p": 15563,
+      "m": 4710,
+      "q": -16084,
+      "primitive_coefficients_ascending": [
+        -8042,
+        0,
+        -7065,
+        15563
+      ],
+      "height": 15563,
+      "height_exponent_logH_logN": 0.3493406546444546,
+      "root_mod_N": 880324693270,
+      "F_root_mod_N": 0,
+      "derivative_root_mod_N": 0,
+      "discriminant": -434283633690992532,
+      "discriminant_over_N": -434268
+    }
+  ],
+  "comparison": {
+    "fixed_root_degree3_height_exponent": 0.5,
+    "counting_floor_degree3_height_exponent": 0.25,
+    "observed_exponents_are_finite_artefacts_not_asymptotics": true
+  },
+  "scan_note": "The larger certificates were found by the square-divisor m-scan in tools/scan_cubic_critical_defect_mscan.py. Exponents near 1/3 are finite artifacts only; bounded scans do not prove existence or efficient search asymptotically."
+}
