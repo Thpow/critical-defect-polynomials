@@ -142,3 +142,12 @@ MIT
 ## Collaboration
 
 Agent-facing instructions are in `AGENTS.md`. The central machine-readable task map, benchmark pipeline, and cross-repository index are at [prime-factorization-experiment](https://github.com/Thpow/prime-factorization-experiment). Contributions should be exact, reproducible, and explicit about what is not proved.
+
+## Exceptional triple-root regime
+
+`theory/exceptional-cubic-index-amplification.md` records the exact Dedekind
+criterion for exceptional ramified cubics `y^3+B*y+C` with `p|B`: the
+equation-order index requires `p^2|C` (equivalently `p^2|T` for `T=27C`).
+First-power/`p^2` discriminant divisibility alone can be absorbed into field
+ramification. Run `sage tools/check_exceptional_cubic_index.sage`; output is
+recorded in `evidence/exceptional-cubic-index.json`.
