@@ -81,6 +81,8 @@ If \(a,q,\) or \(k\) is divisible by \(\ell\), then \(\gcd(aqk,n)\) already reve
 ## Repository contents
 
 - `theory/critical-defect-trinomials.md` — derivation, degree-\(d\) discriminant formula, counting heuristic, and open problems.
+- `theory/power-critical-absorption.md` — exact higher-degree power-critical families plus a finite field-discriminant absorption certificate.
+- `tools/check_power_absorption.gp` — PARI/GP reproduction of the absorption certificate.
 - `tools/scan_cubic_critical_defect_mscan.py` — exact toy-scale scanner based on square divisors of \(m^3-kn\).
 - `tools/verify_certificates.py` — dependency-light exact verifier for the finite certificates.
 - `evidence/cubic-critical-defect.json` — machine-checkable finite certificates for small synthetic semiprimes.
@@ -129,7 +131,7 @@ Open mathematical problems include:
 1. Find a non-enumerative construction of small solutions to
    \(am^3-p^2q=kn\).
 2. Determine whether the Mordell-curve/pure-cubic-norm reformulation has exploitable complexity structure.
-3. Extend the mechanism beyond the trinomial family so hidden higher discriminant valuation is not visible in small public cofactors.
+3. Extend the mechanism beyond the trinomial family so hidden higher discriminant valuation is not visible in small public cofactors or absorbed entirely by field ramification; see `theory/power-critical-absorption.md`.
 4. Clarify exactly when low-height modular double roots improve nonlinear polynomial-pair quality in practice.
 
 No RSA, ECC, or SHA-256 consequence is currently established.

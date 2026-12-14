@@ -1,0 +1,11 @@
+critical_relation_ok=1
+polynomial_irreducible=1
+poldisc=376158907656084058307000543232
+poldisc_divisible_by_N2=1
+fielddisc=515993014617399256936900608
+index_square=729
+factor_index_square=Mat([3, 6])
+factor_N=[10007, 1; 10009, 1]
+hidden_index_gcd=1
+field_hidden_valuation_10007=2
+field_hidden_valuation_10009=2
