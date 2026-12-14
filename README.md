@@ -137,3 +137,6 @@ No RSA, ECC, or SHA-256 consequence is currently established.
 ## License
 
 MIT
+## Collaboration
+
+Agent-facing instructions are in `AGENTS.md`. The central machine-readable task map, benchmark pipeline, and cross-repository index are at [prime-factorization-experiment](https://github.com/Thpow/prime-factorization-experiment). Contributions should be exact, reproducible, and explicit about what is not proved.
