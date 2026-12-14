@@ -122,6 +122,17 @@ equation-discriminant valuation without exposing a proper factor through a
 visible gcd, or a genuine fractional/nonmaximal-order mechanism.  None is
 established here.
 
+## Counting obstruction
+
+Let `H` bound the coefficient height.  In the family above, the coefficient
+monomial `c m^2` must itself be at most `H`, so the number of weighted
+`(c,m)` pairs is only about `H` up to logarithmic factors.  For a congruence
+modulo `N^t`, each pair has probability about `H/N^t` of permitting a
+constant term in `[-H,H]`.  The exponent-only expectation is therefore
+`H^2/N^t`, giving a generic counting threshold `H>N^{t/2}`.  For the quartic
+Dedekind escape (`t=2`) this is already linear in `N` unless additional
+independent additive terms or nonlinear cancellation are introduced.
+
 ## Exact Dedekind test in the monic normalization
 
 Write the shifted monic quartic as
