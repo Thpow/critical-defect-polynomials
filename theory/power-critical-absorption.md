@@ -106,9 +106,12 @@ rules out treating \(N^2\mid\operatorname{disc}(F)\) as sufficient.
 
 If `A+2cm^d=kN` and \(\gcd(k,N)=1\), each hidden prime divides the critical
 value only once.  The squared discriminant factor therefore contributes
-exactly exponent two per hidden prime.  If a hidden prime divides `k`, then
-\(\gcd(k,N)\) already exposes a factor.  Thus the no-leak first-power version
-is capped at exponent two.
+exactly exponent two per hidden prime.  If exactly one hidden prime divides `k`, then
+\(\gcd(k,N)\) already exposes that factor.  Full divisibility `N | k` does
+not expose a proper factor, but raises the construction congruence to a
+higher power and is the hard escape case.  Thus the low-height first-power
+version is capped at exponent two unless the higher-power construction is
+solved.
 
 For degree four, a triple local root can already account for two units of tame
 field-discriminant ramification.  The exponent is therefore absorbable exactly
@@ -118,6 +121,29 @@ A possible escape would need mixed or nonlinear critical collisions that raise
 equation-discriminant valuation without exposing a proper factor through a
 visible gcd, or a genuine fractional/nonmaximal-order mechanism.  None is
 established here.
+
+## Exact Dedekind test in the monic normalization
+
+Write the shifted monic quartic as
+
+\[
+G(y)=y^4+4My^3+C,
+\qquad C=A+27M^4.
+\]
+
+Let `r` be an odd prime not dividing `M`, and suppose `r | C`.  Then
+
+\[
+G(y)\equiv y^3(y+4M)\pmod r.
+\]
+
+In Dedekind's criterion one may take `g=y(y+4M)`, `h=y^2`, and
+`gh-G=-C`.  The auxiliary polynomial is therefore the constant `t=-C/r`.
+If `v_r(C)=1`, that constant is nonzero modulo `r` and the equation order is
+locally maximal at `r`.  If `v_r(C)>=2`, it vanishes and `y` becomes a common
+Dedekind factor, giving nonmaximality (under the standard separability
+hypotheses).  Thus the needed object is higher critical-value valuation, not
+mere discriminant divisibility.
 
 ## Scope
 
